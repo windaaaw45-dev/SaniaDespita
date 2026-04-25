@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SaniaAtheneum | Membangun Masa Depan Digital Anda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#f7f9fb",
+                    "on-error-container": "#93000a",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#004f4f",
+                    "primary-container": "#001b3d",
+                    "on-secondary-fixed": "#002020",
+                    "secondary": "#006a6a",
+                    "outline-variant": "#c4c6cf",
+                    "on-primary-fixed": "#001b3d",
+                    "secondary-container": "#8cf3f3",
+                    "tertiary-fixed-dim": "#00daf3",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#001f24",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#001f24",
+                    "surface-dim": "#d8dadc",
+                    "tertiary-fixed": "#9cf0ff",
+                    "primary-fixed-dim": "#b1c7f2",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-surface-variant": "#44474e",
+                    "outline": "#74777f",
+                    "surface-variant": "#e0e3e5",
+                    "inverse-on-surface": "#eff1f3",
+                    "on-primary": "#ffffff",
+                    "tertiary": "#000000",
+                    "on-secondary-container": "#007070",
+                    "on-tertiary-container": "#0091a2",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e6e8ea",
+                    "primary-fixed": "#d6e3ff",
+                    "on-tertiary-fixed-variant": "#004f58",
+                    "on-primary-fixed-variant": "#31476b",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#191c1e",
+                    "secondary-fixed": "#8cf3f3",
+                    "secondary-fixed-dim": "#6fd7d6",
+                    "background": "#f7f9fb",
+                    "inverse-primary": "#b1c7f2",
+                    "on-primary-container": "#6f84ac",
+                    "surface-container": "#eceef0",
+                    "on-surface": "#191c1e",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#2d3133",
+                    "surface-tint": "#495f84",
+                    "surface-container-low": "#f2f4f6",
+                    "surface": "#f7f9fb",
+                    "primary": "#000000"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #001b3d 0%, #000000 100%);
+        }
+        .asymmetric-shape {
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Shell -->
+<nav class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-xl shadow-[0px_20px_40px_rgba(25,28,30,0.06)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<a class="text-2xl font-extrabold tracking-tighter text-[#001B3D]" href="#">SaniaAtheneum</a>
+<div class="hidden md:flex items-center space-gap-8 gap-8">
+<a class="text-[#006a6a] border-b-2 border-[#006a6a] pb-1 font-['Manrope'] font-bold tracking-tight" href="#">Beranda</a>
+<a class="text-[#44474e] hover:text-[#001B3D] transition-colors font-['Manrope'] font-bold tracking-tight" href="#tentang">Tentang</a>
+<a class="text-[#44474e] hover:text-[#001B3D] transition-colors font-['Manrope'] font-bold tracking-tight" href="#layanan">Layanan</a>
+<a class="text-[#44474e] hover:text-[#001B3D] transition-colors font-['Manrope'] font-bold tracking-tight" href="#portfolio">Portfolio</a>
+<a class="text-[#44474e] hover:text-[#001B3D] transition-colors font-['Manrope'] font-bold tracking-tight" href="#kontak">Kontak</a>
+</div>
+<button class="bg-[#001B3D] text-white px-6 py-2.5 rounded-lg font-bold hover:scale-105 active:scale-95 transition-all duration-300">
+                Hubungi Kami
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center pt-20 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-12 items-center relative z-10">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-sm">rocket_launch</span>
+<span class="text-xs font-bold tracking-widest uppercase">Digital Transformation 2026</span>
+</div>
+<h1 class="font-headline text-display-lg text-[3.5rem] leading-[1.1] font-extrabold text-primary-container -tracking-[0.02em]">
+                    Membangun Masa <br/> Depan <span class="text-secondary italic">Digital</span> Anda
+                </h1>
+<p class="text-body-lg text-lg text-on-surface-variant max-w-lg leading-relaxed">
+                    Atheneum Digital adalah mitra strategis untuk transformasi bisnis Anda. Kami menghadirkan solusi teknologi yang presisi, estetis, dan berdampak nyata.
+                </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="hero-gradient text-on-primary px-8 py-4 rounded-lg font-bold flex items-center gap-3 hover:scale-105 active:scale-95 transition-all duration-300 shadow-xl shadow-primary-container/20">
+                        Konsultasi Sekarang
+                        <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="px-8 py-4 rounded-lg font-bold text-primary-container border border-outline-variant/30 hover:bg-surface-container-low transition-colors">
+                        Lihat Portofolio
+                    </button>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-tertiary-fixed-dim/20 blur-3xl rounded-full"></div>
+<div class="relative rounded-2xl overflow-hidden shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-700">
+<img class="w-full h-[500px] object-cover" data-alt="Modern minimalist office workspace with high-end tech equipment and a professional software developer working on multiple screens in a bright environment" src="Sania.jpeg"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-xl shadow-lg border border-outline-variant/10 max-w-[240px]">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant">Klien Puas</p>
+<p class="font-bold text-xl">500+</p>
+</div>
+</div>
+<p class="text-[10px] text-on-surface-variant leading-tight">Membantu bisnis lokal dan internasional berkembang di era digital.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Tentang Kami Section -->
+<section class="py-32 bg-surface-container-low" id="tentang">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 grid grid-cols-2 gap-4">
+<div class="space-y-4 pt-12">
+<img class="rounded-xl h-64 w-full object-cover shadow-lg" data-alt="Diverse creative team collaborating in a sunlit modern studio with architectural elements and minimalist decor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkaTYHkyOlAKlGEECU3fcnMrDbh-nM-RZKR-qiWM-WgLGfb6T85p0AihUMJgQ6Zl_BViWp8E5s4AZnAxbuIBGKkqJ4rsk7Jug4FvRqnuku07ic-AvgrW5GrTuSRw_XJfWWsugJJaNZQ7s_TkAlXsuMj0GNWr8QEj4lx2LFk61j24XPSQjIE-xP6luGaXFjpTHGtyA2FFPcqMDRJMuI8qeiIpEyCl9ksdb6dmAxISeve0A7LP-OLNrTL30-iLUMgsG9j0zk28bs3Q"/>
+<img class="rounded-xl h-48 w-full object-cover shadow-lg" data-alt="Close-up of a digital design process on a high-resolution tablet with clean lines and sophisticated teal accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnl6i5qBz4fMw1uMjTD5jjY5-K7T1iW3sPcoCz0wi-vk5aB0zfzBRBvpbgNtnCpX6DwwhmXEaG7iyaZOJ69m5d8Fp20Ccye5bWuIz-OejyX2pgmQ9PilwF5cGR_kOr9ZWbkKbyElPWSIOI_B0vNg8gvacVoArj-NcyAHhGy2ugSSw7uqtfpg9bibIyHLu0fN4rdKjUyAFIBw7drNrPDOzqzo8s_CuGFey7wsMUzirvRoND6W8Y32SaLQkNhD7j40DGSiY9PUed7Q"/>
+</div>
+<div class="space-y-4">
+<img class="rounded-xl h-48 w-full object-cover shadow-lg" data-alt="Professional meeting in a glass-walled conference room with high-end aesthetic and soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnV9d3Vz4L0MnRX2zkSR6a9_VcBaUMLoloXIpPR3c7kjL9UmbZf8gp52oiv6FGBY3_5Nf64zhXnIC_TrOKbUrYUZClxZwF-S5ImUC56QBbEUwCVUKINjfKiljI9XJ_rsY2Yvyee1uWD78zzA3BlRIq9qwfmimVf9vQg_K9ZpTF4bAO2jJ1HcWMf1S-k-aa8yA7iBe5YW8IPvnaixC8ERaIMO5j2AB6_xRnJ0Y7ho6nadEXktiYed3eTNTqjkTJBGgzB8MisIaVGg"/>
+<img class="rounded-xl h-64 w-full object-cover shadow-lg" data-alt="Two professionals shaking hands in a modern atrium reflecting a sense of partnership and trust" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPEu0ZHgqOwuUGvxcOmOG9B0cODcvQeBn77DzFtADHxI3vpcPybNxzKDDgReaUtNcEvIPNyysjD5rZtIdHkLm5WpNopgGWqQ6qD77KWCkHxTaHXqvVbrSa0-WRk0tX9Kx1nce6qLz1eromcfNZLVVLJ34TInwZPtE_YZcftUxVkGRpRq5ilN-tF7M7h7XmF5MVX6YPsSuk75WEJ7BM25F019mdquiyQqN4vRfi_zj9tPBz9zstYqmTibqXWOQbMgU8rLkQBmXk8w"/>
+</div>
+</div>
+<div class="md:col-span-7 space-y-8">
+<div class="flex items-center gap-3">
+<span class="w-12 h-[2px] bg-secondary"></span>
+<span class="text-secondary font-bold tracking-widest text-sm uppercase">Tentang Kami</span>
+</div>
+<h2 class="font-headline text-headline-lg text-4xl font-bold text-primary-container leading-tight">
+                        Misi Kami Adalah Mendefinisikan <br/> Ulang Standar Digital Indonesia.
+                    </h2>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Berdiri di jantung inovasi, Atheneum bukan sekadar agensi digital. Kami adalah "Digital Atheneum"—sebuah ruang di mana kreativitas bertemu dengan presisi teknis. Kami percaya bahwa setiap brand memiliki cerita unik yang layak disampaikan melalui medium digital yang luar biasa.
+                    </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div class="space-y-2">
+<h4 class="font-bold text-primary-container">Visi Futuristik</h4>
+<p class="text-sm text-on-surface-variant">Membangun ekosistem digital yang inklusif dan progresif untuk masa depan bisnis.</p>
+</div>
+<div class="space-y-2">
+<h4 class="font-bold text-primary-container">Inovasi Tanpa Batas</h4>
+<p class="text-sm text-on-surface-variant">Eksperimentasi teknologi terbaru untuk memberikan keunggulan kompetitif bagi klien kami.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Layanan Section -->
+<section class="py-32 bg-surface" id="layanan">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center max-w-2xl mx-auto mb-20 space-y-4">
+<h2 class="font-headline text-headline-lg text-4xl font-bold text-primary-container italic">Solusi Unggul Untuk Anda</h2>
+<p class="text-on-surface-variant">Layanan end-to-end yang dirancang untuk mempercepat pertumbuhan bisnis Anda di ruang digital.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Development Card -->
+<div class="group p-10 rounded-2xl bg-surface-container-lowest border border-outline-variant/10 hover:bg-primary-container transition-all duration-500 shadow-[0px_20px_40px_rgba(25,28,30,0.06)]">
+<div class="w-16 h-16 rounded-xl bg-secondary-container flex items-center justify-center mb-8 group-hover:bg-tertiary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:text-primary-container">code</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 group-hover:text-white transition-colors">Digital Development</h3>
+<p class="text-on-surface-variant group-hover:text-white/70 transition-colors leading-relaxed mb-6">
+                        Website kustom, aplikasi mobile, dan sistem enterprise yang skalabel dan aman.
+                    </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> Web Apps &amp; SaaS
+                        </li>
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> Mobile Development
+                        </li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold group-hover:text-tertiary-fixed-dim" href="#">
+                        Selengkapnya <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+<!-- Design Card -->
+<div class="group p-10 rounded-2xl bg-surface-container-lowest border border-outline-variant/10 hover:bg-primary-container transition-all duration-500 shadow-[0px_20px_40px_rgba(25,28,30,0.06)]">
+<div class="w-16 h-16 rounded-xl bg-secondary-container flex items-center justify-center mb-8 group-hover:bg-tertiary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:text-primary-container">palette</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 group-hover:text-white transition-colors">UI/UX &amp; Branding</h3>
+<p class="text-on-surface-variant group-hover:text-white/70 transition-colors leading-relaxed mb-6">
+                        Desain visual yang memikat dengan fokus pada pengalaman pengguna yang intuitif.
+                    </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> Interface Design
+                        </li>
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> Brand Identity
+                        </li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold group-hover:text-tertiary-fixed-dim" href="#">
+                        Selengkapnya <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+<!-- Marketing Card -->
+<div class="group p-10 rounded-2xl bg-surface-container-lowest border border-outline-variant/10 hover:bg-primary-container transition-all duration-500 shadow-[0px_20px_40px_rgba(25,28,30,0.06)]">
+<div class="w-16 h-16 rounded-xl bg-secondary-container flex items-center justify-center mb-8 group-hover:bg-tertiary-fixed-dim transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl group-hover:text-primary-container">trending_up</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 group-hover:text-white transition-colors">Digital Marketing</h3>
+<p class="text-on-surface-variant group-hover:text-white/70 transition-colors leading-relaxed mb-6">
+                        Strategi pemasaran berbasis data untuk meningkatkan ROI dan visibilitas brand Anda.
+                    </p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> SEO &amp; SEM
+                        </li>
+<li class="flex items-center gap-2 text-sm text-on-surface-variant group-hover:text-white/80">
+<span class="material-symbols-outlined text-xs">check_circle</span> Social Strategy
+                        </li>
+</ul>
+<a class="inline-flex items-center gap-2 text-secondary font-bold group-hover:text-tertiary-fixed-dim" href="#">
+                        Selengkapnya <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Section (Bento Grid) -->
+<section class="py-32 bg-surface-container-low" id="portfolio">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="space-y-4 max-w-xl">
+<h2 class="font-headline text-headline-lg text-4xl font-extrabold text-primary-container">Karya Pilihan Kami</h2>
+<p class="text-on-surface-variant">Eksplorasi proyek-proyek terbaru di mana kami berhasil mengubah visi klien menjadi realitas digital yang prestisius.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-white transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[300px]">
+<!-- Project 1 -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-2xl shadow-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A premium financial dashboard interface with dark mode aesthetic and complex data visualizations in shades of blue and teal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBr-q1JoJLDSEOHLfBogUFNmyzCZkBsNXVrEZAaYoPGs9GvJsvswLIpkzLAr1C16DmhN2G8zDMg01Iw34RcjBjzKB9zWFVeOrh4E2Q1XFQvfPhFvtIkUUNozhHXHMhh-KLBprnPZe4jOSTX7r45UqHQcdgxghJs7g5y-jvxX5IrVSG6eetilyczG1ln0bsTJyhOXXVy3M5WtKpKPGijtYamhT-JWrnUURu2N-p0q22h7BiNZkM6Y3KoG5CPdp6cVW_t8t5DktYPWQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-tertiary-fixed-dim text-sm font-bold uppercase tracking-widest mb-2">Fintech</span>
+<h4 class="text-white text-2xl font-bold mb-2">Lumina Wealth App</h4>
+<p class="text-white/70 text-sm mb-6 max-w-md">Platform manajemen aset digital yang menggabungkan keamanan tinggi dengan user interface elegan.</p>
+<a class="text-white font-bold inline-flex items-center gap-2" href="#">Detail Proyek <span class="material-symbols-outlined">open_in_new</span></a>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="relative group overflow-hidden rounded-2xl shadow-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Product photography of high-end minimalist luxury watch with soft focus background and premium lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK7Si9dkeVTC8Yteg2EkNlbaqMUYCFE_WF-sxK6x1gbplcF1X9_t_abMTjHidRA48Zc0ZGBukC7PstMGvcyV2U7Oo3XmdPC2EBKcHdnvkbbBCwR9NnWAJgyxRHzxcS3MrjqLTqJUU2y4_S5-PntyxNEF9FLjhhaNlmvfY7rkXJZUfEcPCfwjwuwVaYEhF_X-tbJrPWgItO3C2LP7cW1CTbTG1Pv0wcopNHWpKrAMekBG_m5NaxnvIvdboodRcgt2u7mwWVgcWPOg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-tertiary-fixed-dim text-sm font-bold uppercase tracking-widest mb-2">E-Commerce</span>
+<h4 class="text-white text-2xl font-bold">Chronos Luxury</h4>
+<a class="text-white font-bold inline-flex items-center gap-2" href="#">Detail <span class="material-symbols-outlined text-sm">north_east</span></a>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="relative group overflow-hidden rounded-2xl shadow-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Digital analytics screens showing real-time data metrics and graphs with a futuristic tech vibe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4-M0F2_P6-Ii1Pd9NJJrFUzux7MpeewhFwW2ETc2HyK4yaCNcBVZYdtCAJezO9jkzb3T4b8oS6CsE5I2aD9nXXO0qttrn2r1JoYpiWCpSoRppccvwWJznroWwVHtXQfLlcg5fY9h5C7H7v2x8tLOWp7pCyG5iWbqI5Gm5vtF1_OP9xZlPfJg77N3RUlIyxFQ4NnWfvtXqEmMYUActyzY8Si5FL3IwwLtimfAHU8ErDTGdFuFq8jPugYuWuR1jRyNXu-g4p4c8pA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-tertiary-fixed-dim text-sm font-bold uppercase tracking-widest mb-2">SAAS</span>
+<h4 class="text-white text-2xl font-bold">Nexus Analytics</h4>
+<a class="text-white font-bold inline-flex items-center gap-2" href="#">Detail <span class="material-symbols-outlined text-sm">north_east</span></a>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-2xl shadow-xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern architecture photography of a glass building reflecting the blue sky, representing corporate stability and innovation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC26Ovd-EiP5rRpfY2J9SYSTPyAzuCvkuSpySI5LM80r2E8MZ3OhcC2o4mkUBz0u1XKXA8oidpx03-GpD6Efzjfaujm5dWFtLDoiw48yyNybQ1_444jPcQEH_pO8qrRPfQW1JtDlDgB4sdEyTzTnx8RG5qSWGYG_I_TBnmwX2Ye6sxXapmx7kLXP9J2hxdC2jufCiB8HCzdyyVG1xJvB0oXtbNTYepk_4HY_hD7hhFh6Fr9q_1wpfJCYjXn4d-vgVIjNddQRHDSPA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-10">
+<span class="text-tertiary-fixed-dim text-sm font-bold uppercase tracking-widest mb-2">Real Estate</span>
+<h4 class="text-white text-2xl font-bold">Vantage Living</h4>
+<a class="text-white font-bold inline-flex items-center gap-2" href="#">Detail <span class="material-symbols-outlined text-sm">north_east</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Kontak Section -->
+<section class="py-32 bg-surface" id="kontak">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-20">
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline text-headline-lg text-4xl font-bold text-primary-container">Mari Berkolaborasi</h2>
+<p class="text-on-surface-variant leading-relaxed">Punya ide luar biasa? Mari kita bicarakan bagaimana kami bisa membantu mewujudkannya dengan teknologi terbaik.</p>
+</div>
+<div class="space-y-8">
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold mb-1">Email Kami</p>
+<p class="text-lg font-bold">SaniaAtheneumdigital@Gmail.com</p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold mb-1">Telepon</p>
+<p class="text-lg font-bold">+62 21 5550 1234</p>
+</div>
+</div>
+<div class="flex items-start gap-6 group">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center group-hover:bg-secondary group-hover:text-white transition-all">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-xs text-on-surface-variant uppercase tracking-widest font-bold mb-1">Alamat</p>
+<p class="text-lg font-bold">Bangkinang Kampar , Riau  Indonesia</p>
+</div>
+</div>
+</div>
+<div class="h-64 rounded-2xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 shadow-lg">
+<img class="w-full h-full object-cover" data-alt="Stylized city map of Jakarta's central business district with highlighted locations in teal and navy" data-location="Jakarta" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0oyRAKNKK_Y0mlYQ_0XUJot6M_5yZyzg8Ax_hRulG0WdXK3ZZYTb-9bybUl4F3VmuO6iiiqMaAvlyge75I7CPxXPA5FLA7BcFCNR0tSCgoRX8ri6jmYO_jORvp0WxY3pHLolTig_S1Vom7WkFtlzynUIiXjp2DnnH2Fhyp_TUPe-mHeNBlHW_S2LTwOP4QIPLzsmIR8iAhAaMIUJwQ2QdhrH7KDblNxysF9mmIFhbUL3CTsFW6qPLCwR0XAil7rONvBNqdstsKQ"/>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-12 rounded-[2rem] shadow-xl border border-outline-variant/10">
+<form class="space-y-6">
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary-container">Nama Lengkap</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-high border-none focus:ring-2 focus:ring-secondary transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary-container">Email</label>
+<input class="w-full px-6 py-4 rounded-xl bg-surface-container-high border-none focus:ring-2 focus:ring-secondary transition-all" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary-container">Layanan</label>
+<select class="w-full px-6 py-4 rounded-xl bg-surface-container-high border-none focus:ring-2 focus:ring-secondary transition-all appearance-none">
+<option>Digital Development</option>
+<option>UI/UX &amp; Branding</option>
+<option>Digital Marketing</option>
+<option>Konsultasi Strategis</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary-container">Pesan Anda</label>
+<textarea class="w-full px-6 py-4 rounded-xl bg-surface-container-high border-none focus:ring-2 focus:ring-secondary transition-all" placeholder="Ceritakan proyek Anda..." rows="5"></textarea>
+</div>
+<button class="w-full hero-gradient text-white py-5 rounded-xl font-bold text-lg hover:scale-[1.02] active:scale-95 transition-all duration-300 shadow-xl shadow-primary-container/20" type="submit">
+                            Kirim Pesan
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Shell -->
+<footer class="w-full rounded-t-[2rem] bg-[#f2f4f6] dark:bg-[#001B3D]">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 max-w-7xl mx-auto">
+<div class="space-y-4 mb-8 md:mb-0">
+<a class="text-xl font-bold text-[#001B3D] dark:text-white" href="#">SaniaAtheneum</a>
+<p class="text-[#44474e] dark:text-[#c4c6cf] font-['Inter'] text-sm leading-relaxed max-w-xs">
+                    Membantu bisnis bertransformasi menjadi entitas digital yang elegan dan berdaya saing global.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mb-8 md:mb-0">
+<a class="text-[#44474e] dark:text-[#c4c6cf] hover:translate-x-2 transition-transform duration-300 font-['Inter'] text-sm leading-relaxed" href="#">Facebook</a>
+<a class="text-[#44474e] dark:text-[#c4c6cf] hover:translate-x-2 transition-transform duration-300 font-['Inter'] text-sm leading-relaxed" href="#">Instagram</a>
+<a class="text-[#44474e] dark:text-[#c4c6cf] hover:translate-x-2 transition-transform duration-300 font-['Inter'] text-sm leading-relaxed" href="#">LinkedIn</a>
+<a class="text-[#44474e] dark:text-[#c4c6cf] hover:translate-x-2 transition-transform duration-300 font-['Inter'] text-sm leading-relaxed" href="#">Twitter</a>
+</div>
+<div class="text-center md:text-right">
+<p class="text-[#44474e] dark:text-[#c4c6cf] font-['Inter'] text-sm leading-relaxed cursor-pointer hover:text-[#006a6a]" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                    © 2026 SaniaAtheneum Digital. Semua Hak Dilindungi.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
